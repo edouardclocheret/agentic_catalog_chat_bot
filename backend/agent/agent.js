@@ -17,6 +17,8 @@ export async function runAgent(sessionState, userMessage) {
       goalType: sessionState.goalType || null
     };
 
+    // modification
+
     // Run through graph
     const output = await agentGraph.invoke(input);
 
