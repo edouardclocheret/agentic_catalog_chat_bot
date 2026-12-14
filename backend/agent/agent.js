@@ -10,7 +10,6 @@ export async function runAgent(sessionState, userMessage) {
   try {
     const input = {
       userMessage,
-      messages: sessionState.messages || [],
       productModel: sessionState.productModel || null,
       partNumber: sessionState.partNumber || null,
       symptoms: sessionState.symptoms || [],
